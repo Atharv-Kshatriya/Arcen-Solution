@@ -1,0 +1,46 @@
+[
+  {
+    "id": "part_6.stl",
+    "is_ring": false,
+    "inner_diameter_mm": null,
+    "closed": true,
+    "weight_g_18k_yellow": 6.632,
+    "reason": "There is no finger hole between 12 and 26 mm wide."
+  },
+  {
+    "id": "ring_1.stl",
+    "is_ring": true,
+    "inner_diameter_mm": 17.318,
+    "closed": true,
+    "weight_g_18k_yellow": 4.646
+  },
+  {
+    "id": "ring_2.stl",
+    "is_ring": true,
+    "inner_diameter_mm": 16.099,
+    "closed": true,
+    "weight_g_18k_yellow": 4.218
+  },
+  {
+    "id": "ring_3.glb",
+    "is_ring": true,
+    "inner_diameter_mm": 18.131,
+    "closed": true,
+    "weight_g_18k_yellow": 4.809
+  },
+  {
+    "id": "ring_4.stl",
+    "is_ring": true,
+    "inner_diameter_mm": 16.506,
+    "closed": false,
+    "weight_g_18k_yellow": null,
+    "reason": "The metal surface is not closed (it has gaps), so the weight cannot be trusted."
+  },
+  {
+    "id": "ring_5.stl",
+    "is_ring": true,
+    "inner_diameter_mm": 17.299,
+    "closed": true,
+    "weight_g_18k_yellow": 4.731
+  }
+]

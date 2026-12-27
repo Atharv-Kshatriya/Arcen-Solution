@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data_dir/
+tools/.blender_lock

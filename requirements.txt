@@ -1,0 +1,8 @@
+numpy
+scipy
+trimesh
+networkx
+opencv-python-headless
+fastapi
+uvicorn
+psutil

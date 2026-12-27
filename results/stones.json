@@ -1,0 +1,82 @@
+[
+  {
+    "id": "photo_1.jpg",
+    "status": "ok",
+    "stones": [
+      {
+        "cut": "oval",
+        "length_mm": 8.0,
+        "width_mm": 6.07
+      },
+      {
+        "cut": "emerald",
+        "length_mm": 7.07,
+        "width_mm": 5.08
+      },
+      {
+        "cut": "round",
+        "length_mm": 6.47,
+        "width_mm": 6.47
+      }
+    ]
+  },
+  {
+    "id": "photo_2.jpg",
+    "status": "ok",
+    "stones": [
+      {
+        "cut": "oval",
+        "length_mm": 9.0,
+        "width_mm": 7.0
+      },
+      {
+        "cut": "emerald",
+        "length_mm": 8.02,
+        "width_mm": 6.1
+      },
+      {
+        "cut": "round",
+        "length_mm": 7.44,
+        "width_mm": 7.44
+      },
+      {
+        "cut": "round",
+        "length_mm": 5.0,
+        "width_mm": 5.0
+      }
+    ]
+  },
+  {
+    "id": "photo_3.jpg",
+    "status": "ok",
+    "stones": [
+      {
+        "cut": "oval",
+        "length_mm": 9.96,
+        "width_mm": 8.01
+      },
+      {
+        "cut": "emerald",
+        "length_mm": 9.16,
+        "width_mm": 7.1
+      },
+      {
+        "cut": "round",
+        "length_mm": 5.83,
+        "width_mm": 5.83
+      }
+    ]
+  },
+  {
+    "id": "photo_4.jpg",
+    "status": "refused",
+    "stones": [],
+    "reason": "No bank card found. Put a bank card flat beside the stones."
+  },
+  {
+    "id": "photo_5.jpg",
+    "status": "refused",
+    "stones": [],
+    "reason": "Some stones are touching. Separate them with a clear gap and retake."
+  }
+]

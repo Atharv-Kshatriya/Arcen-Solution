@@ -1,0 +1,259 @@
+[
+  {
+    "id": "B01",
+    "status": "ready",
+    "inner_diameter_mm": 17.32,
+    "metal": "gold_18k_yellow",
+    "stone_kind": "diamond",
+    "stone_cut": "round",
+    "stone_mm": [
+      6.5,
+      6.5
+    ],
+    "stone_count": 1,
+    "setting": "prong",
+    "band_thickness_mm": 1.7,
+    "questions_about": [],
+    "sources": {
+      "inner_diameter_mm": "worked out from the US size",
+      "metal": "from the customer",
+      "stone_kind": "from the customer",
+      "stone_cut": "from the customer",
+      "stone_mm": "from the customer",
+      "stone_count": "from the customer (one stone named)",
+      "setting": "from the customer",
+      "band_thickness_mm": "default"
+    }
+  },
+  {
+    "id": "B02",
+    "status": "ready",
+    "inner_diameter_mm": 17.19,
+    "metal": "gold_18k_rose",
+    "stone_kind": "emerald",
+    "stone_cut": "round",
+    "stone_mm": [
+      5.0,
+      5.0
+    ],
+    "stone_count": 1,
+    "setting": "bezel",
+    "band_thickness_mm": 1.7,
+    "questions_about": [],
+    "sources": {
+      "inner_diameter_mm": "worked out from the Indian size",
+      "metal": "from the customer",
+      "stone_kind": "from the customer",
+      "stone_cut": "from the customer",
+      "stone_mm": "from the customer",
+      "stone_count": "from the customer (one stone named)",
+      "setting": "from the customer",
+      "band_thickness_mm": "default"
+    }
+  },
+  {
+    "id": "B03",
+    "status": "needs_answer",
+    "inner_diameter_mm": 16.51,
+    "metal": null,
+    "stone_kind": "sapphire",
+    "stone_cut": "oval",
+    "stone_mm": [
+      7.0,
+      5.0
+    ],
+    "stone_count": 1,
+    "setting": "prong",
+    "band_thickness_mm": 1.7,
+    "questions_about": [
+      "metal"
+    ],
+    "sources": {
+      "inner_diameter_mm": "worked out from the US size",
+      "stone_kind": "from the customer",
+      "stone_cut": "from the customer",
+      "stone_mm": "from the customer",
+      "stone_count": "from the customer (one stone named)",
+      "setting": "from the customer",
+      "band_thickness_mm": "default"
+    }
+  },
+  {
+    "id": "B04",
+    "status": "needs_answer",
+    "inner_diameter_mm": null,
+    "metal": "gold_18k_yellow",
+    "stone_kind": "diamond",
+    "stone_cut": "emerald",
+    "stone_mm": [
+      6.0,
+      4.0
+    ],
+    "stone_count": 1,
+    "setting": "prong",
+    "band_thickness_mm": 1.7,
+    "questions_about": [
+      "inner_diameter"
+    ],
+    "sources": {
+      "metal": "from the customer",
+      "stone_kind": "from the customer",
+      "stone_cut": "from the customer",
+      "stone_mm": "from the customer",
+      "stone_count": "from the customer (one stone named)",
+      "setting": "from the customer",
+      "band_thickness_mm": "default"
+    }
+  },
+  {
+    "id": "B05",
+    "status": "needs_answer",
+    "inner_diameter_mm": 17.3,
+    "metal": "silver_925",
+    "stone_kind": "none",
+    "stone_cut": null,
+    "stone_mm": null,
+    "stone_count": 0,
+    "setting": "none",
+    "band_thickness_mm": 0.6,
+    "questions_about": [
+      "band_thickness"
+    ],
+    "sources": {
+      "inner_diameter_mm": "from the customer",
+      "metal": "from the customer",
+      "stone_kind": "from the customer",
+      "stone_count": "worked out: no stone",
+      "setting": "worked out: no stone",
+      "band_thickness_mm": "from the customer"
+    }
+  },
+  {
+    "id": "B06",
+    "status": "ready",
+    "inner_diameter_mm": 18.13,
+    "metal": "gold_14k_yellow",
+    "stone_kind": "diamond",
+    "stone_cut": "round",
+    "stone_mm": [
+      6.5,
+      6.5
+    ],
+    "stone_count": 1,
+    "setting": "prong",
+    "band_thickness_mm": 1.7,
+    "questions_about": [],
+    "sources": {
+      "inner_diameter_mm": "worked out from the US size",
+      "metal": "from the customer",
+      "stone_kind": "from the customer",
+      "stone_cut": "from the customer",
+      "stone_mm": "worked out from carat",
+      "stone_count": "from the customer (one stone named)",
+      "setting": "from the customer",
+      "band_thickness_mm": "default"
+    }
+  },
+  {
+    "id": "B07",
+    "status": "ready",
+    "inner_diameter_mm": 16.51,
+    "metal": "gold_18k_yellow",
+    "stone_kind": "ruby",
+    "stone_cut": "round",
+    "stone_mm": [
+      6.0,
+      6.0
+    ],
+    "stone_count": 1,
+    "setting": "prong",
+    "band_thickness_mm": 1.7,
+    "questions_about": [],
+    "sources": {
+      "inner_diameter_mm": "worked out from the US size",
+      "metal": "from the customer",
+      "stone_kind": "from the customer",
+      "stone_cut": "from the customer",
+      "stone_mm": "from the customer",
+      "stone_count": "from the customer (one stone named)",
+      "setting": "from the customer",
+      "band_thickness_mm": "default"
+    }
+  },
+  {
+    "id": "B08",
+    "status": "needs_answer",
+    "inner_diameter_mm": null,
+    "metal": "gold_18k_yellow",
+    "stone_kind": "diamond",
+    "stone_cut": "round",
+    "stone_mm": [
+      5.0,
+      5.0
+    ],
+    "stone_count": 1,
+    "setting": "prong",
+    "band_thickness_mm": 1.7,
+    "questions_about": [
+      "inner_diameter"
+    ],
+    "sources": {
+      "metal": "from the customer",
+      "stone_kind": "from the customer",
+      "stone_cut": "from the customer",
+      "stone_mm": "from the customer",
+      "stone_count": "from the customer (one stone named)",
+      "setting": "from the customer",
+      "band_thickness_mm": "default"
+    }
+  },
+  {
+    "id": "B09",
+    "status": "needs_answer",
+    "inner_diameter_mm": 17.83,
+    "metal": "gold_18k_white",
+    "stone_kind": "emerald",
+    "stone_cut": "round",
+    "stone_mm": [
+      8.0,
+      8.0
+    ],
+    "stone_count": 30,
+    "setting": "prong",
+    "band_thickness_mm": 1.7,
+    "questions_about": [
+      "stone"
+    ],
+    "sources": {
+      "inner_diameter_mm": "worked out from the Indian size",
+      "metal": "from the customer",
+      "stone_kind": "from the customer",
+      "stone_cut": "from the customer",
+      "stone_mm": "from the customer",
+      "stone_count": "from the customer",
+      "setting": "default",
+      "band_thickness_mm": "default"
+    }
+  },
+  {
+    "id": "B10",
+    "status": "ready",
+    "inner_diameter_mm": 18.95,
+    "metal": "silver_925",
+    "stone_kind": "none",
+    "stone_cut": null,
+    "stone_mm": null,
+    "stone_count": 0,
+    "setting": "none",
+    "band_thickness_mm": 2.0,
+    "questions_about": [],
+    "sources": {
+      "inner_diameter_mm": "worked out from the US size",
+      "metal": "from the customer",
+      "stone_kind": "from the customer",
+      "stone_count": "worked out: no stone",
+      "setting": "worked out: no stone",
+      "band_thickness_mm": "from the customer"
+    }
+  }
+]

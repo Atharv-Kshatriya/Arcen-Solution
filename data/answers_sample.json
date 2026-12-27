@@ -1,0 +1,81 @@
+{
+  "briefs": {
+    "B01": {
+      "status": "ready",
+      "inner_diameter_mm": 17.32,
+      "metal": "gold_18k_yellow",
+      "stone_kind": "diamond",
+      "stone_cut": "round",
+      "stone_mm": [
+        6.5,
+        6.5
+      ],
+      "stone_count": 1,
+      "setting": "prong",
+      "band_thickness_mm": 1.7,
+      "questions_about": []
+    },
+    "B03": {
+      "status": "needs_answer",
+      "inner_diameter_mm": 16.51,
+      "metal": null,
+      "stone_kind": "sapphire",
+      "stone_cut": "oval",
+      "stone_mm": [
+        7,
+        5
+      ],
+      "stone_count": 1,
+      "setting": "prong",
+      "band_thickness_mm": 1.7,
+      "questions_about": [
+        "metal"
+      ]
+    },
+    "B07": {
+      "status": "ready",
+      "inner_diameter_mm": 16.51,
+      "metal": "gold_18k_yellow",
+      "stone_kind": "ruby",
+      "stone_cut": "round",
+      "stone_mm": [
+        6,
+        6
+      ],
+      "stone_count": 1,
+      "setting": "prong",
+      "band_thickness_mm": 1.7,
+      "questions_about": []
+    }
+  },
+  "rings": {
+    "ring_1.stl": {
+      "is_ring": true,
+      "inner_diameter_mm": 17.32,
+      "closed": true,
+      "weight_g_18k_yellow": 4.65
+    }
+  },
+  "stones": {
+    "photo_1.jpg": {
+      "status": "ok",
+      "stones": [
+        {
+          "cut": "oval",
+          "length_mm": 8.0,
+          "width_mm": 6.0
+        },
+        {
+          "cut": "emerald",
+          "length_mm": 7.0,
+          "width_mm": 5.0
+        },
+        {
+          "cut": "round",
+          "length_mm": 6.5,
+          "width_mm": 6.5
+        }
+      ]
+    }
+  }
+}
