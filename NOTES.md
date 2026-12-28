@@ -33,9 +33,12 @@ Favourite part: **[fill in]**. Least favourite: **[fill in]**.
 part_6.stl has no finger hole. Its weight is still reported because the metal surface is closed and the weight can be trusted; only the diameter is null. Also, a stone with a size but no cut is asked about instead of assumed round.
 
 ## 4. AI tools
-Claude (Anthropic) planned the project and wrote the code, tests and these notes. Two times it was wrong:
-- Its first card detector fitted edges to a compressed contour, so the card corners were wrong and stones measured too large.
-- Its first GLB code scaled the metal but not the stone object, so ring_3 was reported as not a ring.
+I worked with Claude (Anthropic) on this project. I contributed to the planning and logic, directing the approach and making decisions along the way, while Claude helped shape the plan and wrote the code, tests and these notes.
+
+Two AI-generated errors had to be corrected:
+
+1) The first card detector fitted edges to a compressed contour, so the card corners were wrong and stones measured too large.
+2) The first GLB code scaled the metal but not the stone object, so ring_3 was reported as not a ring.
 
 ## 5. Questions
 **Resize ring_1 from US 7 to US 9.** Never scale the whole model. Find the finger axis (the gauge already does) and the head with its stone and prongs. Move the head outwards by the change in radius (about 0.81 mm) as a rigid piece. Remap only the shank: keep each point's height above the bore and its width, increase the bore radius, and blend the angles near the head so the joint stays smooth. Then check that stone and prong vertices have the same distances to each other, the thickness is unchanged and the mesh is closed.
